@@ -1,0 +1,22 @@
+[
+  {
+    "proyectoId": 1,
+    "riesgo": "Retraso por configuración firewall",
+    "impacto": "alto",
+    "probabilidad": "media",
+    "responsable": "Infra",
+    "mitigacion": "Validación previa + checklist",
+    "estado": "abierto",
+    "fechaActualizacion": "2025-08-05"
+  },
+  {
+    "proyectoId": 2,
+    "riesgo": "Dependencia SAP no priorizada",
+    "impacto": "alto",
+    "probabilidad": "alta",
+    "responsable": "SAP",
+    "mitigacion": "Escalar a PMO",
+    "estado": "abierto",
+    "fechaActualizacion": "2025-08-06"
+  }
+]

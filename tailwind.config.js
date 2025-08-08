@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.{js,jsx,ts,tsx}'], theme:{ extend:{ colors:{ brand:{ blue:'#0057B7' }, status:{ green:'#28A745', yellow:'#FFC107', red:'#DC3545' }}}}, plugins:[] }

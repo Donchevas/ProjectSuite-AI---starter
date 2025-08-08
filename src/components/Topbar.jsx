@@ -1,0 +1,1 @@
+export default function Topbar(){return(<header className='h-14 bg-white border-b flex items-center px-4 justify-between'><div className='font-medium'>Bienvenido a ProjectSuite AI</div><div className='text-sm text-gray-500'>v0.1 • Demo</div></header>) }

@@ -1,0 +1,20 @@
+[
+  {
+    "fecha": "2025-08-05",
+    "autor": "Percy",
+    "proyectoId": 1,
+    "texto": "Listo checklist de logística para sedes de provincia."
+  },
+  {
+    "fecha": "2025-08-06",
+    "autor": "Zenia",
+    "proyectoId": 1,
+    "texto": "Pendiente taxi y cable consola para sede Arequipa."
+  },
+  {
+    "fecha": "2025-08-06",
+    "autor": "Equipo SAP",
+    "proyectoId": 2,
+    "texto": "Estimación de servicios lista para revisión."
+  }
+]

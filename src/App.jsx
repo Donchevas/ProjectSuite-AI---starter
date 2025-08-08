@@ -1,0 +1,12 @@
+import { Routes, Route, Navigate } from 'react-router-dom'
+import Sidebar from './components/Sidebar.jsx'
+import Topbar from './components/Topbar.jsx'
+import Dashboard from './pages/Dashboard.jsx'
+import Projects from './pages/Projects.jsx'
+import Risks from './pages/Risks.jsx'
+import Milestones from './pages/Milestones.jsx'
+import Reports from './pages/Reports.jsx'
+import Lessons from './pages/Lessons.jsx'
+import AiTools from './pages/AiTools.jsx'
+import Client from './pages/Client.jsx'
+export default function App(){return(<div className='flex h-screen overflow-hidden'><Sidebar/><div className='flex-1 flex flex-col'><Topbar/><div className='p-4 overflow-auto'><Routes><Route path='/' element={<Dashboard/>}/><Route path='/projects' element={<Projects/>}/><Route path='/risks' element={<Risks/>}/><Route path='/milestones' element={<Milestones/>}/><Route path='/reports' element={<Reports/>}/><Route path='/lessons' element={<Lessons/>}/><Route path='/ai-tools' element={<AiTools/>}/><Route path='/client' element={<Client/>}/><Route path='*' element={<Navigate to='/' replace/>}/></Routes></div></div></div>) }

@@ -1,0 +1,26 @@
+[
+  {
+    "proyectoId": 1,
+    "hito": "Migración sede Dasso",
+    "fecha": "2025-07-01",
+    "estado": "entregado"
+  },
+  {
+    "proyectoId": 1,
+    "hito": "Migración sede Merino",
+    "fecha": "2025-07-04",
+    "estado": "entregado"
+  },
+  {
+    "proyectoId": 1,
+    "hito": "Migración sede CM Surco",
+    "fecha": "2025-07-18",
+    "estado": "observado"
+  },
+  {
+    "proyectoId": 2,
+    "hito": "Integración SAP-GIS",
+    "fecha": "2025-09-15",
+    "estado": "en curso"
+  }
+]

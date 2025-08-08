@@ -1,1 +1,1 @@
-# ProjectSuite-AI---starter
+# ProjectSuite AI – Starter (React + Vite + Tailwind)\n\n## Requisitos\n- Node 18+\n\n## Instalación\n```bash\nnpm install\nnpm run dev\n```\n\n## Estructura\n- src/components, src/pages, src/data, src/services\n- IA simulada en `src/services/ai.js`\n

@@ -1,0 +1,2 @@
+import projects from '../data/projects.json'
+export default function Client(){const p=projects[0];return(<div className='bg-white border rounded-lg p-4'><div className='font-medium mb-2'>Vista Cliente – {p.cliente}</div><div className='text-sm'>Proyecto: {p.nombre} • Avance: {p.avance}% • Estado: {p.estado}</div><div className='text-sm mt-2'>Próximos pasos: Validaciones, aprobación SAP, cronograma actualizado.</div></div>) }

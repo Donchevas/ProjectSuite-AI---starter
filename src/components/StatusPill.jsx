@@ -1,0 +1,1 @@
+export default function StatusPill({status}){const map={verde:'bg-status-green/15 text-status-green',amarillo:'bg-status-yellow/15 text-status-yellow',rojo:'bg-status-red/15 text-status-red'};return <span className={`px-2 py-1 rounded text-xs ${map[status]||'bg-gray-100'}`}>{status}</span>}

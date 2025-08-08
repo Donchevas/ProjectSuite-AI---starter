@@ -1,0 +1,4 @@
+import KpiCard from '../components/KpiCard.jsx'
+import projects from '../data/projects.json'
+import { predictDelays } from '../services/ai.js'
+export default function Dashboard(){const activos=projects.length;const enRiesgo=projects.filter(p=>p.estado!=='verde').length;const pendientes=4;const alerts=predictDelays();return(<div className='space-y-4'><div className='grid grid-cols-1 md:grid-cols-3 gap-4'><KpiCard title='Proyectos activos' value={activos}/><KpiCard title='Proyectos en riesgo' value={enRiesgo}/><KpiCard title='Entregables pendientes' value={pendientes}/></div><div className='bg-white border rounded-lg p-4'><div className='font-medium mb-2'>Alertas críticas (IA)</div>{alerts.length===0&&<div className='text-sm text-gray-500'>Sin alertas por ahora.</div>}<ul className='list-disc pl-5 text-sm'>{alerts.map((a,i)=><li key={i}>{a.message}</li>)}</ul></div></div>) }

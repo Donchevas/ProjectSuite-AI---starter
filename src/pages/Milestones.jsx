@@ -1,0 +1,2 @@
+import milestones from '../data/milestones.json'
+export default function Milestones(){return(<div className='bg-white border rounded-lg p-4'><div className='font-medium mb-3'>Hitos y Entregables</div><ul className='space-y-2 text-sm'>{milestones.map((m,i)=>(<li key={i} className='flex items-center justify-between border rounded p-2'><div><div className='font-medium'>{m.hito}</div><div className='text-gray-500'>{m.fecha}</div></div><span className='text-xs uppercase'>{m.estado}</span></li>))}</ul></div>) }

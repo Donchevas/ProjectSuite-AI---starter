@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nombre": "SD-WAN Nacional",
+    "cliente": "Mapfre",
+    "pm": "Christian",
+    "avance": 68,
+    "estado": "amarillo",
+    "fechaFinEstimada": "2025-09-30"
+  },
+  {
+    "id": 2,
+    "nombre": "Software de Integridad",
+    "cliente": "Calidda",
+    "pm": "Equipo AYESA",
+    "avance": 40,
+    "estado": "rojo",
+    "fechaFinEstimada": "2025-12-15"
+  },
+  {
+    "id": 3,
+    "nombre": "Evaluación de Desempeño",
+    "cliente": "Calidda",
+    "pm": "Christian",
+    "avance": 82,
+    "estado": "verde",
+    "fechaFinEstimada": "2025-10-20"
+  }
+]

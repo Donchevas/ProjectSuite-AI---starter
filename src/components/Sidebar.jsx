@@ -1,0 +1,3 @@
+import { NavLink } from 'react-router-dom'
+const items=[{to:'/',label:'Dashboard'},{to:'/projects',label:'Proyectos'},{to:'/risks',label:'Riesgos'},{to:'/milestones',label:'Hitos y Entregables'},{to:'/reports',label:'Reportes'},{to:'/lessons',label:'Lecciones'},{to:'/ai-tools',label:'IA Smart Tools'},{to:'/client',label:'Vista Cliente'}]
+export default function Sidebar(){return(<aside className='w-64 bg-white border-r h-full hidden md:block'><div className='p-4 font-bold text-brand-blue'>ProjectSuite AI</div><nav className='px-2'>{items.map(i=>(<NavLink key={i.to} to={i.to} className={({isActive})=>`block px-3 py-2 rounded mb-1 ${isActive?'bg-blue-50 text-brand-blue font-medium':'hover:bg-gray-100'}`}>{i.label}</NavLink>))}</nav></aside>) }
